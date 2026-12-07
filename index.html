@@ -18,268 +18,148 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/avatar.png">
 <link rel="apple-touch-icon" href="assets/avatar.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="news.css">
 <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 
-<header class="masthead" id="top">
-  <div class="ears">
-    <span>Doha, Qatar</span>
-    <span>Vol. 1 · No. 1</span>
-    <span class="ears__end"><span id="issue-date">November 2026</span><button type="button" class="edition" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Night edition</button></span>
+<header class="wrap" id="top">
+  <div class="top">
+    <div><div class="top__date" id="issue-date">December 2026</div><div class="top__place">Doha, Qatar</div></div>
+    <div class="top__actions">
+      <button type="button" class="edition" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Night edition</button>
+      <a class="btn" href="mailto:mohammedsherinofficial@gmail.com"><span class="btn__long">Hiring for 2027?&nbsp;</span>Email me</a>
+      <a class="plain" href="assets/mohammed-sherin-cv.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
   </div>
-  <h1 class="title">Mohammed Sherin</h1>
-  <div class="strap">
-    <span>Business analysis &amp; consulting</span>
-    <nav aria-label="Sections"><a href="#features">Projects</a><a href="#cv">Experience</a><a href="#writing">Writing</a><a href="blog/">Blog</a><a href="#profile">Profile</a><a href="#letters">Contact</a></nav>
-    <span>With a developer's toolkit</span>
-  </div>
+  <a class="nameplate" href="./"><h1>Mohammed Sherin</h1><span class="tagline">Business analysis &amp; consulting, with a developer's toolkit</span></a>
+  <nav class="sections" aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#writing">Writing</a><a href="blog/">Blog</a><a href="#profile">Profile</a><a href="#contact">Contact</a></nav>
+  <div class="double"></div>
 </header>
 
-<main id="content" tabindex="-1">
+<main id="content" class="wrap" tabindex="-1">
+  <div class="front">
 
-  <!-- ===== front page ===== -->
-  <section class="front">
-    <article class="lead project" id="openministry">
-      <p class="kicker">Cover story · openMinistry</p>
-      <h2 class="headline">A public record of what Kerala's ministers say</h2>
-      <p class="deck">Nobody was keeping track of what politicians said in public, so I worked out what a trustworthy record would need and built it: 600+ checked statements from 140 public representatives, searchable and open to everyone.</p>
-      <p class="byline">By Mohammed Sherin · Founder</p>
-      <figure class="demo" data-src="https://www.openministry.live" data-kind="live" data-title="openMinistry">
-        <div class="demo__chrome"><span class="url">openministry.live</span><span class="tag">Static demo</span></div>
-        <div class="demo__stage"><img src="assets/shots/openministry.jpg" alt="openMinistry's statements page with verified quotes, topic tags and sources" width="1400" height="875"><button class="play">Try it here</button></div>
-        <figcaption>A static demo with a sample of the archive. Press play to browse it inside the page.</figcaption>
-      </figure>
-      <div class="cols">
-        <p class="dropcap">Before any code, the question was what should count. A statement had to be a direct quote, dated, sourced and tied to one person, and nothing could go public until a person had checked it. From there the process was clear: the system reads Kerala's newspapers, an <a class="term" href="#g-ai">AI model</a> picks out what each minister or MLA said, and a moderator approves or rejects it before it reaches the site.</p>
-        <p>Approved statements go to a searchable website and an open <a class="term" href="#g-api">API</a>, so journalists and researchers can reuse the data. I designed and built all of it, from the review workflow to the servers. The full platform is offline for now because hosting costs money, but a static demo with a sample of the archive is still up.</p>
-        <p class="spec">Built with <a class="term" href="#g-python">Python</a> · <a class="term" href="#g-nextjs">Next.js</a> · <a class="term" href="#g-postgresql">PostgreSQL</a> · <a class="term" href="#g-docker">Docker</a></p>
-        <p class="links"><a href="https://openministry.live" target="_blank" rel="noopener">openministry.live ↗</a> <a href="https://github.com/mdsherinoff/openMinistry" target="_blank" rel="noopener">Source ↗</a></p>
+    <section class="front__main" id="projects" aria-label="Projects">
+      <div class="lead">
+        <div class="lead__text">
+          <a class="story" href="projects/openministry.html">
+            <span class="kicker kicker--red">Cover story <span>· openMinistry</span></span>
+            <span class="hl hl--xl">A public record of what Kerala's ministers say</span>
+            <span class="sum">Nobody was keeping track of what politicians said in public, so I worked out what a trustworthy record would need and built it: 600+ checked statements from 140 public representatives.</span>
+            <span class="meta">Read the story ›</span>
+          </a>
+          <hr>
+          <a class="story" href="projects/complyqatar.html">
+            <span class="kicker">In development <span>· ComplyQatar</span></span>
+            <span class="hl hl--l">Every licence, permit and contract a company holds, with a warning before any of them lapse</span>
+            <span class="sum">One place for a company's trade licences, permits and contracts across every site, with a first rollout planned at Transind Holding.</span>
+          </a>
+        </div>
+        <a class="lead__img" href="projects/openministry.html" tabindex="-1" aria-hidden="true">
+          <img class="shot" src="assets/shots/openministry.jpg" alt="" width="1400" height="875">
+          <span class="credit">openministry.live · static demo</span>
+        </a>
       </div>
-    </article>
 
-    <aside class="rail">
-      <div class="intro-box">
-        <img src="assets/avatar.png" alt="Mohammed Sherin's avatar, a pixel-art black cat" width="72" height="72">
-        <p><strong>Final-year Computer Science student at Qatar University, moving into business analysis and consulting.</strong> I like helping people work out what they actually need, then seeing it through until it works for them.</p>
-        <p>I've built every project on this page myself, so I can talk to engineers in their terms and to everyone else in theirs. I'm looking for business analyst and consulting roles from <em>Summer 2027</em>.</p>
-        <p class="links"><a href="mailto:mohammedsherinofficial@gmail.com">Email</a> <a href="assets/mohammed-sherin-cv.pdf" target="_blank" rel="noopener">CV (PDF, 36 KB) ↗</a> <a href="https://www.linkedin.com/in/mdsherinoff" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/mdsherinoff" target="_blank" rel="noopener">GitHub ↗</a></p>
+      <div class="pair">
+        <a class="story" href="projects/manglish.html">
+          <span class="kicker">Language <span>· Manglish Keyboard</span></span>
+          <span class="hl hl--l">Type <i>namaskaram</i>, get <span lang="ml">നമസ്കാരം</span></span>
+          <span class="sum">There was no way to type Malayalam in Raycast, so I wrote one, and it passed the store review.</span>
+          <span class="meta">On the Raycast Store</span>
+        </a>
+        <a class="story" href="projects/wc-pool.html">
+          <span class="kicker">Sport <span>· World Cup Prediction Pool</span></span>
+          <span class="hl hl--l">Twenty friends, 104 matches, one leaderboard</span>
+          <span class="sum">A prediction league I built and ran for friends and family through the 2026 World Cup.</span>
+          <span class="meta">20 players · 104 matches</span>
+        </a>
       </div>
-      <h3 class="rail__h">In this issue</h3>
-      <ol class="toc">
-        <li><a href="#bingely"><span>Bingely</span><em>A viewing planner</em></a></li>
-        <li><a href="#manglish"><span>Manglish Keyboard</span><em>Typing in Malayalam</em></a></li>
-        <li><a href="#areyoufreeyet"><span>AreYouFreeYet</span><em>Find a free hour</em></a></li>
-        <li><a href="#wc-pool"><span>Prediction Pool</span><em>The World Cup league</em></a></li>
-        <li><a href="#dearyou"><span>Dear You</span><em>Airmail postcards</em></a></li>
-        <li><a href="#telefin"><span>telefin</span><em>Telegram to a film library</em></a></li>
-        <li><a href="#odins-garden"><span>Odin's Garden</span><em>A plant diary</em></a></li>
-        <li><a href="#complyqatar"><span>ComplyQatar</span><em>In development</em></a></li>
-        <li><a href="#cv"><span>The CV, briefly</span><em>Three roles in Doha</em></a></li>
-        <li><a href="#writing"><span>From the blog</span><em>Home network notes</em></a></li>
-      </ol>
-    </aside>
-  </section>
 
-  <!-- ===== features ===== -->
-  <section class="features" id="features" aria-label="Projects">
-    <h2 class="section-label"><span>Features</span></h2>
-
-    <article class="feature project" id="bingely">
-      <div class="feature__text">
-        <p class="kicker">Film · Bingely</p>
-        <h3 class="headline">Stop wondering when you'll finish a show</h3>
-        <p class="deck">Search a film, series or anime, say how much time you have, and get a viewing schedule built around your week.</p>
-        <p class="dropcap">I built it for people like me who start <em>One Piece</em> with no idea how long it'll take. It looks up each title and its running time in <a class="term" href="#g-tmdb">TMDB</a>, a public film catalogue, and fits the watching around the free time you give it.</p>
-        <p class="spec">Built with <a class="term" href="#g-nextjs">Next.js</a> · <a class="term" href="#g-typescript">TypeScript</a> · <a class="term" href="#g-postgresql">PostgreSQL</a></p>
-        <p class="links"><a href="https://bingeplan.vercel.app" target="_blank" rel="noopener">bingeplan.vercel.app ↗</a> <a href="https://github.com/mdsherinoff/bingely" target="_blank" rel="noopener">Source ↗</a></p>
+      <h2 class="section-h">More projects</h2>
+      <div class="smalls">
+        <a class="story small" href="projects/bingely.html"><span><span class="hl hl--m">Stop wondering when you'll finish a show</span><span class="meta">Bingely</span></span><img src="assets/shots/bingely.jpg" alt="" loading="lazy" width="1400" height="875"></a>
+        <a class="story small" href="projects/areyoufreeyet.html"><span><span class="hl hl--m">Find the hour when everyone is actually free</span><span class="meta">AreYouFreeYet</span></span><img src="assets/shots/areyoufreeyet.jpg" alt="" loading="lazy" width="1280" height="800"></a>
+        <a class="story small" href="projects/telefin.html"><span><span class="hl hl--m">Forward a film on Telegram. Watch it on the TV.</span><span class="meta">telefin</span></span><img src="assets/shots/telefin.jpg" alt="" loading="lazy" width="1280" height="800"></a>
+        <a class="story small" href="projects/odins-garden.html"><span><span class="hl hl--m">A diary for your plants, a dictionary for the rest</span><span class="meta">Odin's Garden</span></span><img src="assets/shots/odins-garden.jpg" alt="" loading="lazy" width="1280" height="800"></a>
       </div>
-      <figure class="demo" data-src="https://bingeplan.vercel.app" data-kind="live" data-title="Bingely">
-        <div class="demo__chrome"><span class="url">bingeplan.vercel.app</span><span class="tag">Live site</span></div>
-        <div class="demo__stage"><img src="assets/shots/bingely.jpg" alt="Bingely's home page with a search box" loading="lazy" width="1400" height="875"><button class="play">Try it here</button></div>
-        <figcaption>Live. Try planning a series.</figcaption>
-      </figure>
-    </article>
-
-    <blockquote class="pull">“Before anything gets built, I want to know who it's for and what's in their way.”</blockquote>
-
-    <article class="feature feature--flip project" id="manglish">
-      <div class="feature__text">
-        <p class="kicker">Language · Manglish Keyboard</p>
-        <h3 class="headline">Type <i>namaskaram</i>, get <span lang="ml">നമസ്കാരം</span></h3>
-        <p class="deck">There was no way to type Malayalam in <a class="term" href="#g-raycast">Raycast</a>, so I wrote one, and it passed the store review. It's <a href="https://www.raycast.com/mohammed_sherin_mohammed/manglish-keyboard" target="_blank" rel="noopener">on the Raycast Store</a>.</p>
-        <p class="dropcap">You type Malayalam words the way they sound in English letters and get Malayalam script, ready to paste into whatever app you're in. The demo runs the extension's own code against the same Google service, so what you type here is what you'd get in Raycast.</p>
-        <p class="spec">Built with <a class="term" href="#g-typescript">TypeScript</a> · <a class="term" href="#g-react">React</a></p>
-        <p class="links"><a href="https://www.raycast.com/mohammed_sherin_mohammed/manglish-keyboard" target="_blank" rel="noopener">Install on Raycast ↗</a> <a href="https://github.com/mdsherinoff/manglish-keyboard" target="_blank" rel="noopener">Source ↗</a></p>
-      </div>
-      <figure class="demo" data-src="demos/manglish/" data-kind="real" data-title="Manglish Keyboard">
-        <div class="demo__chrome"><span class="url">Raycast · Type in Manglish</span><span class="tag">Real code</span></div>
-        <div class="demo__stage"><img src="assets/shots/manglish.jpg" alt="A Raycast-style window turning namaskaram into Malayalam" loading="lazy" width="1280" height="800"><button class="play">Try it here</button></div>
-        <figcaption>Try <i>mazha</i> (rain) or <i>enthu vishesham</i> (what's up).</figcaption>
-      </figure>
-    </article>
-
-    <article class="feature project" id="areyoufreeyet">
-      <div class="feature__text">
-        <p class="kicker">Scheduling · AreYouFreeYet</p>
-        <h3 class="headline">Find the hour when everyone is actually free</h3>
-        <p class="deck">Add your week, add your friends or send them a link, and see where everyone overlaps, even across time zones.</p>
-        <p class="dropcap">Block out classes by hand or import a calendar file, and everyone's plans line up on one grid in whichever time zone you're viewing from. There are no accounts to create and nothing is stored on a server: the whole plan travels inside the share link. This isn't a demo version. It's the live app, opening on a sample plan with four people in Doha, India and London.</p>
-        <p class="spec">Built with <a class="term" href="#g-nextjs">Next.js</a> · <a class="term" href="#g-typescript">TypeScript</a></p>
-        <p class="links"><a href="https://areyoufreeyet.vercel.app/" target="_blank" rel="noopener">areyoufreeyet.vercel.app ↗</a> <a href="https://github.com/mdsherinoff/areyoufreeyet" target="_blank" rel="noopener">Source ↗</a></p>
-      </div>
-      <figure class="demo" data-src="https://areyoufreeyet.vercel.app/#s=eJyVk81uwjAQhF8F7dmIOAkp5MaBVhU_VdXeKg5uskEWiR3ZThFFvHvllIpgQ2mP2dj7zc6s96BRay7FYw4p1FKZQpZc9nOsJBCoUdYlQvq2B24P2HKfAgHBKoQUFggEDK_wUwr7PdGcDZ6ZYQoI4AcKo53LYXvB2KawRLOVaqN7JWamUW2vXW3_KMwapbhYA4Gc7WyTgIQrAtowZV55Cw-GaRBYjsh_KiNbOZAuMOoAX2RhtkxhbyrWXCAeCdehlEQOlAYulIZp5ELjDnTGxVr3Fkxx8fuEiTtf4qHidr7VOWx4yuOeKa7_G0nSETtn7zdSoCT0TAnGnlLqJ3HX4Tzsqr9wSEyGxPWFernTpI3A8WV08mVSVc0FW2ay3DDDrhkz7gh-Kgqe3drQo2bXndiqu7Ayjl4anAQvWc7ZueJpo2SNg7kUuRTXJFPaDfP7Welb78pX7OcZHTdvdfgCbIBILA" data-kind="live" data-title="AreYouFreeYet">
-        <div class="demo__chrome"><span class="url">areyoufreeyet.vercel.app</span><span class="tag">Live site</span></div>
-        <div class="demo__stage"><img src="assets/shots/areyoufreeyet.jpg" alt="AreYouFreeYet's results heatmap showing when four people across three time zones are free" loading="lazy" width="1280" height="800"><button class="play">Try it here</button></div>
-        <figcaption>Opens on a shared plan. Switch to Friends to add yourself.</figcaption>
-      </figure>
-    </article>
-
-    <article class="feature feature--flip project" id="wc-pool">
-      <div class="feature__text">
-        <p class="kicker">Sport · World Cup Prediction Pool</p>
-        <h3 class="headline">Twenty friends, 104 matches, one leaderboard</h3>
-        <p class="deck">A prediction league I built and ran for friends and family through the 2026 World Cup, with daily standings and charts.</p>
-        <p class="dropcap">Getting twenty people to agree on the rules came first. Group matches score only on the exact scoreline; knockouts pay a point for the winner and two more for the score, with a bracket and awards on top. Results came in automatically from a football data service, with a manual fallback for the days it failed. The demo runs the app's real scoring code with simulated results and a made-up group chat.</p>
-        <p class="spec">Built with <a class="term" href="#g-nextjs">Next.js</a> · <a class="term" href="#g-typescript">TypeScript</a> · <a class="term" href="#g-postgresql">PostgreSQL</a></p>
-        <p class="links"><a href="https://github.com/mdsherinoff/wc-prediction-game" target="_blank" rel="noopener">Source ↗</a></p>
-      </div>
-      <figure class="demo" data-src="demos/wc-pool/" data-kind="real" data-title="WC26 Prediction Pool">
-        <div class="demo__chrome"><span class="url">WC26 Prediction Pool</span><span class="tag">Real scoring</span></div>
-        <div class="demo__stage"><img src="assets/shots/wc-pool.jpg" alt="Scoreline predictions entered for five World Cup matches" loading="lazy" width="1280" height="800"><button class="play">Try it here</button></div>
-        <figcaption>Call the scores, then play the matches out.</figcaption>
-      </figure>
-    </article>
-
-    <article class="feature project" id="dearyou">
-      <div class="feature__text">
-        <p class="kicker">Post · Dear You</p>
-        <h3 class="headline">An airmail postcard, made in a minute</h3>
-        <p class="deck">Pick a front, write a note on the back, add a stamp and postmark, and download both sides to send on WhatsApp or by email.</p>
-        <p class="dropcap">I wanted sending a card to feel like more than a text, without needing an app or an account. There are templates for birthdays, Eid, Diwali and more, photos and emoji you drag into place, and handwriting fonts for the message, with Arabic set right to left. The whole card is drawn in the browser, so the preview is exactly what you download and your photos never leave your device. This is the live site.</p>
-        <p class="spec">Built with HTML · CSS · JavaScript</p>
-        <p class="links"><a href="https://dearyou.fun" target="_blank" rel="noopener">dearyou.fun ↗</a></p>
-      </div>
-      <figure class="demo" data-src="https://dearyou.fun" data-kind="live" data-title="Dear You">
-        <div class="demo__chrome"><span class="url">dearyou.fun</span><span class="tag">Live site</span></div>
-        <div class="demo__stage"><img src="assets/shots/dearyou.jpg" alt="Dear You's editor with an airmail postcard reading Hello from here, beside a list of occasions and templates" loading="lazy" width="1280" height="800"><button class="play">Try it here</button></div>
-        <figcaption>Live. Make a card and flip it over.</figcaption>
-      </figure>
-    </article>
-
-    <div class="pair">
-      <article class="project short" id="telefin">
-        <p class="kicker">Home media · telefin</p>
-        <h3 class="headline">Forward a film on Telegram. Watch it on the TV.</h3>
-        <p>I wanted adding a film to my home library to be as easy as forwarding a message. telefin signs in as a regular Telegram account rather than a bot, which lifts the file limit from 20 MB to 4 GB, then files each download so <a class="term" href="#g-jellyfin">Jellyfin</a> picks it up. The demo is a simulation using its real rules and messages.</p>
-        <figure class="demo" data-src="demos/telefin/" data-kind="sim" data-title="telefin">
-          <div class="demo__chrome"><span class="url">Telegram → Jellyfin</span><span class="tag">Simulation</span></div>
-          <div class="demo__stage"><img src="assets/shots/telefin.jpg" alt="A Telegram chat downloading a film beside a server log" loading="lazy" width="1280" height="800"><button class="play">Try it here</button></div>
-        </figure>
-        <p class="spec">Built with <a class="term" href="#g-python">Python</a> · <a class="term" href="#g-docker">Docker</a> · <a href="https://github.com/mdsherinoff/telefin" target="_blank" rel="noopener">Source ↗</a></p>
-      </article>
-      <article class="project short" id="odins-garden">
-        <p class="kicker">Gardening · Odin's Garden</p>
-        <h3 class="headline">A diary for your plants, a dictionary for the rest</h3>
-        <p>A phone app for logging plants with photos and dated notes. Its dictionary looks plants up in <a class="term" href="#g-gbif">GBIF</a> and reads Wikipedia for care tips, pests and whether they're toxic. The demo is that tab rebuilt for the web, with the same lookups and the same rules.</p>
-        <figure class="demo" data-src="demos/odins-garden/" data-kind="real" data-title="Odin's Garden">
-          <div class="demo__chrome"><span class="url">Odin's Garden · Dictionary</span><span class="tag">Live data</span></div>
-          <div class="demo__stage"><img src="assets/shots/odins-garden.jpg" alt="The Monstera deliciosa page in Odin's Garden's dictionary" loading="lazy" width="1280" height="800"><button class="play">Try it here</button></div>
-        </figure>
-        <p class="spec">Built with <a class="term" href="#g-flutter">Flutter</a> · <a href="https://github.com/mdsherinoff/odins-garden" target="_blank" rel="noopener">Source ↗</a></p>
-      </article>
-    </div>
-
-    <article class="notice" id="complyqatar">
-      <p class="kicker">In development · ComplyQatar</p>
-      <h3 class="headline">Every licence, permit and contract a company holds, with a warning before any of them lapse</h3>
-      <p>Companies in Qatar keep track of trade licences, permits and contracts across several sites, and a lapsed one can mean fines. ComplyQatar gives each company one place for all of them: red, amber and green status by location, renewal reminders, and somewhere to keep the documents. It will be free to start, with a first rollout planned at Transind Holding. The app is still being built and is private, but its home page is up. <a href="#letters">Ask me for a walkthrough</a> of the app itself.</p>
-      <p class="spec">Built with <a class="term" href="#g-nextjs">Next.js</a> · <a class="term" href="#g-typescript">TypeScript</a> · <a class="term" href="#g-postgresql">PostgreSQL</a></p>
-      <p class="links"><a href="https://complyqatar.netlify.app" target="_blank" rel="noopener">complyqatar.netlify.app ↗</a></p>
-    </article>
-
-    <section class="brief" aria-label="In brief">
-      <h3 class="rail__h">In brief</h3>
-      <ul>
-        <li><a href="https://github.com/mdsherinoff/cmps350-project" target="_blank" rel="noopener"><b>Course Management System.</b></a> A team project: one system for students, instructors and admins, each seeing what their role needs.</li>
-        <li><a href="https://github.com/mdsherinoff/SalesPipelineCRM" target="_blank" rel="noopener"><b>Sales Pipeline CRM.</b></a> A <a class="term" href="#g-crm">CRM</a> for tracking sales deals, built during my Mannai internship.</li>
-        <li><b>Timeflict 3D.</b> A game made by a team of three. I did the gameplay and the scripted events.</li>
-      </ul>
-    </section>
-  </section>
-
-  <!-- ===== back pages ===== -->
-  <section class="back">
-    <section class="cv" id="cv" aria-labelledby="cv-h">
-      <h2 class="section-label" id="cv-h"><span>The CV, briefly</span></h2>
-      <div class="cv__cols">
-        <article><p class="kicker">Sep 2026 — now</p><h3>Kings Marine</h3><p class="role">Web Development Consultant</p><p>I advise management on the company's online presence: scoping and prioritising what to improve, and laying out the options and trade-offs before anything is built. I also lead the website redesign and make the online shop easier to buy from.</p></article>
-        <article><p class="kicker">Jun — Aug 2026</p><h3>Mannai InfoTech</h3><p class="role">Software Developer Intern</p><p>I built a <a class="term" href="#g-crm">CRM</a> that gave the sales team one view of every lead and deal, with dashboards showing how many deals move through each stage, access limited by role, and automatic follow-up reminders.</p></article>
-        <article><p class="kicker">Dec 2025 — Jan 2026</p><h3>Simple Logic</h3><p class="role">Networks / IT Support Intern</p><p>I supported the team looking after the network and IT for 9 Safari Supermarket outlets and malls across Qatar, shadowing the engineers and helping with fixes on-site.</p></article>
-        <article><p class="kicker">2023 — May 2027</p><h3>Qatar University</h3><p class="role">BSc Computer Science</p><p>Project management, principles of management, software engineering, databases, networks, web development. <a class="term" href="#g-ccna">CCNA</a>: Introduction to Networks, Jan 2026.</p></article>
-      </div>
-      <p class="links cv__more"><a href="assets/mohammed-sherin-cv.pdf" target="_blank" rel="noopener">Download the full CV (PDF, 36 KB) ↗</a></p>
+      <p class="more-link"><a href="more.html">All projects, with coursework and team projects ›</a></p>
     </section>
 
-    <section class="writing" id="writing" aria-labelledby="writing-h">
-      <h2 class="section-label" id="writing-h"><span>From the blog</span></h2>
-      <ol class="posts">
+    <aside class="front__rail" aria-label="More on the front page">
+      <a class="story" href="projects/dearyou.html">
+        <img class="shot" src="assets/shots/dearyou.jpg" alt="" width="1280" height="800">
+        <span class="credit">dearyou.fun · live site</span>
+        <span class="hl hl--soft">An airmail postcard, made in a minute</span>
+        <span class="sum">Pick a front, write on the back, add a stamp, and download both sides to send. No app, no account.</span>
+        <span class="meta">100+ clicks from Google search</span>
+      </a>
+      <hr class="rail-rule">
+      <a class="story" href="projects/voyalana.html">
+        <span class="kicker kicker--red">Opens 31 December <span>· Voyalana</span></span>
+        <span class="hl hl--l">Log every place you travel, and see where your friends have been</span>
+        <span class="sum">A travel log with a page for every place and a map of everywhere you've been. The waitlist is open.</span>
+      </a>
+
+      <section class="rail-box" aria-labelledby="about-h">
+        <h2 id="about-h">About the editor</h2>
+        <div class="about">
+          <img src="assets/avatar.png" alt="Mohammed Sherin's avatar, a pixel-art black cat" width="56" height="56">
+          <div>
+            <p><b>Final-year Computer Science student at Qatar University, moving into business analysis and consulting.</b> I like helping people work out what they actually need, then seeing it through until it works for them.</p>
+            <p>I've built every project here myself, so I can talk to engineers in their terms and to everyone else in theirs. I'm looking for business analyst and consulting roles from summer 2027.</p>
+          </div>
+        </div>
+        <p class="rail-links"><a href="mailto:mohammedsherinofficial@gmail.com">Email</a> <a href="https://www.linkedin.com/in/mdsherinoff" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/mdsherinoff" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </section>
+
+
+      <section class="rail-box" id="writing" aria-labelledby="writing-h">
+        <h2 id="writing-h">From the blog</h2>
+        <ol class="posts">
         <!-- writing:start -->
         <li><a href="blog/posts/exitnode-athome/"><time datetime="2026-05-27">27 May 2026</time><b>How I Set Up an Exit Node Through My Home Network</b></a></li>
         <li><a href="blog/posts/accesshome-anywhere/"><time datetime="2026-04-05">5 Apr 2026</time><b>How I Access My Home Network from Anywhere in The World</b></a></li>
         <li><a href="blog/posts/accessserver-tailscale/"><time datetime="2026-04-05">5 Apr 2026</time><b>How I Access My Home Server from Anywhere in The World</b></a></li>
         <!-- writing:end -->
-      </ol>
-      <p class="links cv__more"><a href="blog/">Read the blog</a> <a href="blog/index.xml">RSS</a></p>
-    </section>
+        </ol>
+        <p class="rail-links"><a href="blog/">Read the blog</a> <a href="blog/index.xml">RSS</a></p>
+      </section>
+    </aside>
+  </div>
 
-    <section class="profile" id="profile" aria-labelledby="profile-h">
-      <h2 class="section-label" id="profile-h"><span>Profile</span></h2>
-      <div class="profile__body">
-        <p class="dropcap">I live in Doha, where I'm in my final year of Computer Science at Qatar University. I watch a lot of films, mostly big, patient sci-fi and quieter, carefully framed ones. A couple of these projects grew out of that habit. Bingely plans what I watch, and telefin keeps my home film library stocked.</p>
-        <p>Beyond films, I follow Barça closely and play in a Champions League fantasy league with my friends, which I take very seriously. I also run a small home network, and I write up how I set it up on <a href="blog/">my blog</a>. I speak Malayalam, English and some Tamil. Barça got me learning Spanish, only for me to find out how different it is from Catalan. I'm still a beginner, which mostly means struggling through it.</p>
-      </div>
-    </section>
-
-    <section class="glossary" id="glossary" aria-labelledby="glossary-h">
-      <h2 class="section-label" id="glossary-h"><span>Glossary</span></h2>
-      <dl>
-        <div id="g-ai"><dt>AI model</dt><dd>Software trained on huge amounts of text that can read an article and pull out who said what. Here it does the first pass, and a person makes the final call.</dd></div>
-        <div id="g-api"><dt>API</dt><dd>A way for other software to ask for the data directly, so journalists and researchers can build on it without copying from the website.</dd></div>
-        <div id="g-ccna"><dt>CCNA</dt><dd>Cisco Certified Network Associate, a widely recognised certificate in how computer networks work. Introduction to Networks is its first course.</dd></div>
-        <div id="g-crm"><dt>CRM</dt><dd>Customer relationship management: a system for tracking customers and sales deals from first contact to signed contract.</dd></div>
-        <div id="g-docker"><dt>Docker</dt><dd>A way to package an app with everything it needs, so it runs the same on any server.</dd></div>
-        <div id="g-flutter"><dt>Flutter</dt><dd>Google's toolkit for building one app that runs on both iPhone and Android.</dd></div>
-        <div id="g-gbif"><dt>GBIF</dt><dd>The Global Biodiversity Information Facility, an open database of the world's plant and animal species.</dd></div>
-        <div id="g-jellyfin"><dt>Jellyfin</dt><dd>Free software that turns a home computer into your own Netflix, streaming the films and shows you keep on it to any screen in the house.</dd></div>
-        <div id="g-nextjs"><dt>Next.js</dt><dd>A popular framework for building websites and web apps, used by companies like Netflix and TikTok.</dd></div>
-        <div id="g-postgresql"><dt>PostgreSQL</dt><dd>A widely used database: where an app keeps its records so they stay safe, consistent and searchable.</dd></div>
-        <div id="g-python"><dt>Python</dt><dd>A general-purpose programming language, common for servers, automation and working with data.</dd></div>
-        <div id="g-raycast"><dt>Raycast</dt><dd>A launcher for the Mac: press a shortcut, type what you want, and it does it. Anyone can publish extensions to its store after a review.</dd></div>
-        <div id="g-react"><dt>React</dt><dd>A widely used library for building interactive screens out of reusable pieces.</dd></div>
-        <div id="g-tmdb"><dt>TMDB</dt><dd>The Movie Database, a free, community-built catalogue of films and series that apps can look things up in.</dd></div>
-        <div id="g-typescript"><dt>TypeScript</dt><dd>JavaScript, the language of the web, with checks that catch many mistakes before the code runs.</dd></div>
-      </dl>
-    </section>
+  <section class="band" id="experience" aria-labelledby="experience-h">
+    <h2 id="experience-h">Experience</h2>
+    <ul class="jobs jobs--band">
+      <li><b>Kings Marine</b><span>Web Development Consultant · Sep 2026 — now</span><p>I advise management on the company's online presence, scoping and prioritising what to improve, and lead the website redesign.</p></li>
+      <li><b>Mannai InfoTech</b><span>Software Developer Intern · Jun — Aug 2026</span><p>I built a CRM that gave the sales team one view of every lead and deal, with stage dashboards, role-based access and follow-up reminders.</p></li>
+      <li><b>Simple Logic</b><span>Networks / IT Support Intern · Dec 2025 — Jan 2026</span><p>I supported the team looking after the network and IT for 9 Safari Supermarket outlets and malls across Qatar.</p></li>
+      <li><b>Qatar University</b><span>BSc Computer Science · 2023 — May 2027</span><p>Project management, software engineering, databases, networks. CCNA: Introduction to Networks, Jan 2026.</p></li>
+    </ul>
+    <p class="rail-links"><a href="assets/mohammed-sherin-cv.pdf" target="_blank" rel="noopener">Full CV (PDF, 36 KB) ↗</a></p>
   </section>
 
-  <section class="letters" id="letters" aria-labelledby="letters-h">
-    <h2 id="letters-h">Letters to the editor</h2>
+  <section class="band" id="profile" aria-labelledby="profile-h">
+    <h2 id="profile-h">Profile</h2>
+    <div class="band__cols">
+      <p>I live in Doha, where I'm in my final year of Computer Science at Qatar University. I watch a lot of films, mostly big, patient sci-fi and quieter, carefully framed ones. Two of my smaller projects grew out of that habit: <a href="projects/bingely.html">Bingely</a> plans what I watch, and <a href="projects/telefin.html">telefin</a> keeps my home film library stocked.</p>
+      <p>Beyond films, I follow Barça closely and play in a Champions League fantasy league with my friends, which I take very seriously. I also run a small home network, and I write up how I set it up on <a href="blog/">my blog</a>. I speak Malayalam, English and some Tamil. Barça got me learning Spanish, only for me to find out how different it is from Catalan. I'm still a beginner, which mostly means struggling through it.</p>
+    </div>
+  </section>
+
+  <section class="letters" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Letters to the editor</h2>
     <p>Hiring a business analyst or consultant for summer 2027, want a walkthrough of ComplyQatar, or have a film recommendation? Write in.</p>
     <p class="addr"><a href="mailto:mohammedsherinofficial@gmail.com">mohammedsherinofficial@gmail.com</a></p>
-    <p class="links"><a href="assets/mohammed-sherin-cv.pdf" target="_blank" rel="noopener">CV (PDF, 36 KB) ↗</a> <a href="https://www.linkedin.com/in/mdsherinoff" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/mdsherinoff" target="_blank" rel="noopener">GitHub ↗</a></p>
+    <p class="rail-links"><a href="assets/mohammed-sherin-cv.pdf" target="_blank" rel="noopener">CV (PDF, 36 KB) ↗</a> <a href="https://www.linkedin.com/in/mdsherinoff" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/mdsherinoff" target="_blank" rel="noopener">GitHub ↗</a></p>
   </section>
-
 </main>
 
-<footer class="colophon">
-  <p>Set in Libre Caslon, Newsreader and Libre Franklin. Printed in Doha on no paper at all.</p>
-  <p><a href="#top">Back to the front page ↑</a></p>
+<footer class="wrap colophon">
+  <p>Set in Helvetica. Printed in Doha on no paper at all.</p>
+  <p><a href="#top">Back to the top ↑</a></p>
 </footer>
 
 <script src="main.js"></script>

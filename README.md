@@ -2,12 +2,16 @@
 
 Lives at https://mdsherinoff.github.io/ (this repo is named `mdsherinoff.github.io` on GitHub). The blog is a separate Hugo site (`my-blog` repo), published to the `blog` repo and served at `/blog/`.
 
-One page, laid out like a magazine: who I am, what I'm looking for, and my projects, each with something you can try.
+Laid out like a news front page, set in Helvetica: the front page lists every project as a story, and each story opens its own page with the problem, what I did and the outcome, plus a demo to try.
 
-Plain HTML, CSS and a few lines of JS. No framework and no build step.
+Plain HTML, CSS and a few lines of JS. No framework. The project pages are written by one small script (below); everything else is edited by hand.
 
-- `index.html`: the page
-- `editorial.css`: everything visual, for the homepage and the blog posts
+- `index.html`: the front page (written by hand)
+- `projects/<id>.html`: one page per project, written by `scripts/build_projects.py`
+- `more.html`: every project in one list, plus coursework, also written by the script
+- `scripts/build_projects.py`: the words for each project page and the list; edit it, then run it
+- `news.css`: the look of the front page, the project pages and the list
+- `editorial.css`: the older magazine look, still used by the blog posts and `404.html`
 - `main.js`: swaps a demo's still image for the live demo when you press play
 - `assets/shots/`: preview images (screenshots of the live sites and demos)
 - `demos/`: the demos that run on this site
@@ -21,13 +25,23 @@ Plain HTML, CSS and a few lines of JS. No framework and no build step.
 - `assets/mohammed-sherin-cv.pdf`: the CV the page links to; replace the file to update it
 - `archive/`: earlier designs (2D VHS, 3D store, the first one-page "programme" layout) and retired demos (Ringlog, Language Sort)
 
-openMinistry, Bingely, AreYouFreeYet and Dear You are embedded straight from their live sites.
+openMinistry, Bingely, AreYouFreeYet, Dear You and Voyalana are embedded straight from their live sites.
 
 ## Run locally
 
 ```bash
 python3 -m http.server 4173
 ```
+
+## Changing a project page
+
+Edit the project's entry in `scripts/build_projects.py`, then:
+
+```bash
+python3 scripts/build_projects.py
+```
+
+Its headline and summary on the front page are in `index.html`.
 
 ## Bringing in new blog posts
 

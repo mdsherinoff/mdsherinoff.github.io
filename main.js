@@ -25,12 +25,11 @@ if (edition) {
 systemDark.addEventListener("change", syncEdition);
 syncEdition();
 
-// The masthead dates the issue by the page's last deploy (GitHub Pages sends
-// Last-Modified); the month written in the HTML is the fallback.
+// Like a newspaper, the masthead carries today's date; the month written in
+// the HTML is the fallback without JS.
 const issueDate = document.getElementById("issue-date");
-const modified = new Date(document.lastModified);
-if (issueDate && !isNaN(modified)) {
-  issueDate.textContent = modified.toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+if (issueDate) {
+  issueDate.textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 }
 
 // Demos stay as still images until someone presses play, so the page loads
@@ -122,8 +121,10 @@ function closeDemo() {
   });
 }
 
+// a still (a site that can't be embedded) has no play button and just links out
 document.querySelectorAll(".demo").forEach((fig) => {
   const play = fig.querySelector(".play");
+  if (!play) return;
   const title = fig.dataset.title || fig.closest(".project").querySelector("h3").textContent;
   // every button reads "Try it here", so name the project for screen readers
   play.setAttribute("aria-label", `${play.textContent}: ${title} demo`);
@@ -143,7 +144,8 @@ modal.addEventListener("click", (e) => { if (e.target === modal) closeDemo(); })
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && current) closeDemo(); });
 
 // Dashed words explain themselves: tapping one shows its glossary entry in a
-// small card beside it. Without JS they're plain links to the glossary.
+// small card beside it (hover with a mouse, tap otherwise). The glossary itself
+// stays hidden in the page and only feeds these cards.
 const pop = document.createElement("div");
 pop.className = "term-pop";
 pop.id = "term-pop";
@@ -175,6 +177,16 @@ function showTerm(term) {
   openTerm = term;
 }
 
+// a short grace period lets the pointer travel from the word into the card
+let hoverTimer;
+function leaveSoon(e) {
+  if (e.pointerType !== "mouse") return;
+  clearTimeout(hoverTimer);
+  hoverTimer = setTimeout(closeTerm, 180);
+}
+pop.addEventListener("pointerenter", () => clearTimeout(hoverTimer));
+pop.addEventListener("pointerleave", leaveSoon);
+
 document.querySelectorAll(".term").forEach((term) => {
   term.setAttribute("role", "button");
   term.setAttribute("aria-expanded", "false");
@@ -183,6 +195,13 @@ document.querySelectorAll(".term").forEach((term) => {
     e.preventDefault();
     openTerm === term ? closeTerm() : showTerm(term);
   });
+  // with a mouse, hovering is enough; touch and keyboard still use tap/Enter
+  term.addEventListener("pointerenter", (e) => {
+    if (e.pointerType !== "mouse") return;
+    clearTimeout(hoverTimer);
+    if (openTerm !== term) showTerm(term);
+  });
+  term.addEventListener("pointerleave", leaveSoon);
   // links only answer Enter; buttons answer Space too
   term.addEventListener("keydown", (e) => {
     if (e.key === " ") { e.preventDefault(); term.click(); }
