@@ -90,8 +90,10 @@ main:focus { outline: none; }
 .front__rail { flex: 1 1 300px; min-width: 0; border-left: 1px solid var(--hair); padding-left: 28px; }
 .lead { display: flex; flex-wrap: wrap; gap: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--hair); }
 .lead__text { flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
-.lead__text hr { width: 100%; margin: 0; border: 0; border-top: 1px solid var(--hair); }
-.lead__img { flex: 2 1 380px; min-width: 0; }
+.lead__img { flex: 2 1 380px; min-width: 0; text-decoration: none; }
+.second { display: flex; flex-wrap: wrap; gap: 16px 20px; padding: 20px 0; border-bottom: 1px solid var(--hair); }
+.second__text { flex: 999 1 300px; min-width: 0; }
+.second img { flex: 1 1 220px; max-width: 320px; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border-bottom: 2px solid var(--rule); }
 .pair > .story { padding: 18px 0 18px 20px; }
 .pair > .story:first-child { padding: 18px 20px 18px 0; border-right: 1px solid var(--hair); }
@@ -129,6 +131,7 @@ main:focus { outline: none; }
 @media (max-width: 600px) {
   .pair > .story, .pair > .story:first-child { padding: 18px 0; border-right: 0; }
   .pair > .story:first-child { border-bottom: 1px solid var(--hair); }
+  .second img { max-width: none; }
 }
 
 /* ---------- profile and contact bands ---------- */
