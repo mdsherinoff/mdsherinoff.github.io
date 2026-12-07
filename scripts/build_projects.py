@@ -112,7 +112,7 @@ PROJECTS = [
         "outcome": ["It's live at bingeplan.vercel.app. Try planning a series."],
         "stack": ["nextjs", "typescript", "postgresql"],
         "demo": {"src": "https://bingeplan.vercel.app", "kind": "live", "url": "bingeplan.vercel.app", "tag": "Live site", "caption": "Live. Try planning a series."},
-        "shot": "bingely.jpg", "alt": "Bingely's home page with a search box",
+        "shot": "bingely.jpg", "alt": "Bingely's home page: a search box beside a Breaking Bad plan that finishes on Tue 19 Jan",
         "links": [("bingeplan.vercel.app ↗", "https://bingeplan.vercel.app"), ("Source ↗", "https://github.com/mdsherinoff/bingely")],
     },
     {
